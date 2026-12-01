@@ -1,0 +1,75 @@
+{
+  "anotacoes_shape": [
+    125,
+    13
+  ],
+  "anotacoes_cols": [
+    "session_id",
+    "session_name",
+    "annotation_id",
+    "event_class",
+    "start_time",
+    "end_time",
+    "context_before",
+    "context_after",
+    "clip_start",
+    "clip_end",
+    "notes",
+    "created_at",
+    "updated_at"
+  ],
+  "anotacoes_nulls": {
+    "session_id": 0,
+    "session_name": 0,
+    "annotation_id": 0,
+    "event_class": 0,
+    "start_time": 0,
+    "end_time": 0,
+    "context_before": 0,
+    "context_after": 0,
+    "clip_start": 0,
+    "clip_end": 0,
+    "notes": 125,
+    "created_at": 0,
+    "updated_at": 0
+  },
+  "exclusoes_shape": [
+    66,
+    8
+  ],
+  "exclusoes_cols": [
+    "session_id",
+    "session_name",
+    "exclusion_id",
+    "start_time",
+    "end_time",
+    "reason",
+    "created_at",
+    "updated_at"
+  ],
+  "exclusoes_nulls": {
+    "session_id": 0,
+    "session_name": 0,
+    "exclusion_id": 0,
+    "start_time": 0,
+    "end_time": 0,
+    "reason": 0,
+    "created_at": 0,
+    "updated_at": 0
+  },
+  "janelas_250ms_shape": [
+    730,
+    7
+  ],
+  "janelas_250ms_cols": [
+    "session_id",
+    "session_name",
+    "start_time",
+    "end_time",
+    "event_class",
+    "window_ms",
+    "min_overlap"
+  ],
+  "anotacoes_orfas": [],
+  "exclusoes_orfas": []
+}

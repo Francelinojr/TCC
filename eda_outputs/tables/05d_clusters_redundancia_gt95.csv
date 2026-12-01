@@ -1,0 +1,29 @@
+﻿cluster_id,tamanho,features
+1,19,acc_mag__mean | acc_mag__median | acc_mag__rms | acc_y__iqr | acc_y__rms | acc_y__std | acc_z__iqr | acc_z__max | acc_z__min | acc_z__range | acc_z__rms | acc_z__std | jerk_mag__iqr | jerk_mag__max | jerk_mag__mean | jerk_mag__median | jerk_mag__range | jerk_mag__rms | jerk_mag__std
+2,8,gra_rate__max | gra_rate__mean | gra_rate__range | gra_rate__rms | gra_rate__std | gyr_mag__mean | gyr_mag__rms | gyr_mag__std
+3,4,gra_y__mean | gra_y__median | ori_pitch__mean | ori_pitch__median
+4,4,gra_y__range | gra_y__std | ori_pitch__range | ori_pitch__std
+5,3,acc_y__max | acc_y__min | acc_y__range
+6,3,acc_mag__max | acc_mag__range | acc_mag__std
+7,3,gyr_x__range | gyr_x__rms | gyr_x__std
+8,2,acc_x__rms | acc_x__std
+9,2,acc_z__mean | acc_z__median
+10,2,acc_mag__crest | acc_mag__skew
+11,2,gyr_y__rms | gyr_y__std
+12,2,gyr_z__rms | gyr_z__std
+13,2,gra_rate__var | gyr_mag__var
+14,2,gra_rate__iqr | gyr_mag__iqr
+15,2,gyr_mag__max | gyr_mag__range
+16,2,gra_x__mean | gra_x__median
+17,2,gra_y__var | ori_pitch__var
+18,2,gra_y__iqr | ori_pitch__iqr
+19,2,gra_y__skew | ori_pitch__skew
+20,2,gra_y__max | ori_pitch__min
+21,2,gra_y__min | ori_pitch__max
+22,2,gra_y__rms | ori_pitch__rms
+23,2,gra_y__crest | ori_pitch__crest
+24,2,gra_z__mean | gra_z__median
+25,2,gra_z__range | gra_z__std
+26,2,ori_roll__mean | ori_roll__median
+27,2,jerk_mag__crest | jerk_mag__skew
+28,2,gra_rate__crest | gra_rate__skew

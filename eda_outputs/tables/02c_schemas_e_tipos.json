@@ -1,0 +1,130 @@
+{
+  "Accelerometer": {
+    "schemas_distintos": [
+      [
+        "time",
+        "seconds_elapsed",
+        "z",
+        "y",
+        "x"
+      ]
+    ],
+    "dtypes_por_coluna": {
+      "time": [
+        "int64"
+      ],
+      "seconds_elapsed": [
+        "float64"
+      ],
+      "z": [
+        "float64"
+      ],
+      "y": [
+        "float64"
+      ],
+      "x": [
+        "float64"
+      ]
+    }
+  },
+  "Gravity": {
+    "schemas_distintos": [
+      [
+        "time",
+        "seconds_elapsed",
+        "z",
+        "y",
+        "x"
+      ]
+    ],
+    "dtypes_por_coluna": {
+      "time": [
+        "int64"
+      ],
+      "seconds_elapsed": [
+        "float64"
+      ],
+      "z": [
+        "float64"
+      ],
+      "y": [
+        "float64"
+      ],
+      "x": [
+        "float64"
+      ]
+    }
+  },
+  "Gyroscope": {
+    "schemas_distintos": [
+      [
+        "time",
+        "seconds_elapsed",
+        "z",
+        "y",
+        "x"
+      ]
+    ],
+    "dtypes_por_coluna": {
+      "time": [
+        "int64"
+      ],
+      "seconds_elapsed": [
+        "float64"
+      ],
+      "z": [
+        "float64"
+      ],
+      "y": [
+        "float64"
+      ],
+      "x": [
+        "float64"
+      ]
+    }
+  },
+  "Orientation": {
+    "schemas_distintos": [
+      [
+        "time",
+        "seconds_elapsed",
+        "qz",
+        "qy",
+        "qx",
+        "qw",
+        "roll",
+        "pitch",
+        "yaw"
+      ]
+    ],
+    "dtypes_por_coluna": {
+      "time": [
+        "int64"
+      ],
+      "seconds_elapsed": [
+        "float64"
+      ],
+      "qz": [
+        "float64"
+      ],
+      "qy": [
+        "float64"
+      ],
+      "qx": [
+        "float64"
+      ],
+      "qw": [
+        "float64"
+      ],
+      "roll": [
+        "float64"
+      ],
+      "pitch": [
+        "float64"
+      ],
+      "yaw": [
+        "float64"
+      ]
+    }
+  }
+}

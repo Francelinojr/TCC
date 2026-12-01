@@ -1,0 +1,1010 @@
+Dataset
+├── Normal
+│   ├── N(1)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(10)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(11)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(13)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(14)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(15)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(16)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(17)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(18)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(19)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(2)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(20)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(21)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(22)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(23)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(24)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(25)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(26)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(27)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(28)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(29)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(3)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(30)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(31)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(32)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(33)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(34)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(35)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(36)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Location.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(37)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(4)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(5)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(6)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(7)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   ├── N(8)
+│   │   ├── Accelerometer.csv
+│   │   ├── AccelerometerUncalibrated.csv
+│   │   ├── Annotation.csv
+│   │   ├── Gravity.csv
+│   │   ├── Gyroscope.csv
+│   │   ├── GyroscopeUncalibrated.csv
+│   │   ├── Metadata.csv
+│   │   ├── Orientation.csv
+│   │   └── TotalAcceleration.csv
+│   └── N(9)
+│       ├── Accelerometer.csv
+│       ├── AccelerometerUncalibrated.csv
+│       ├── Annotation.csv
+│       ├── Gravity.csv
+│       ├── Gyroscope.csv
+│       ├── GyroscopeUncalibrated.csv
+│       ├── Metadata.csv
+│       ├── Orientation.csv
+│       └── TotalAcceleration.csv
+└── Quedas
+    ├── 001_quedas_2026_09_23_22_44_34_4.421s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 002_quedas_2026_09_23_22_44_48_3.581s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 003_quedas_2026_09_23_22_45_40_2.482s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 004_quedas_2026_09_23_22_45_50_5.051s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 005_quedas_2026_10_12_14_12_10_5.451s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 006_quedas_2026_10_12_14_12_35_6.863s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 007_quedas_2026_10_12_14_13_24_5.177s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 008_quedas_2026_10_12_14_13_52_5.783s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 009_quedas_2026_10_12_14_14_19_5.918s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 010_quedas_2026_10_12_14_15_00_4.466s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 011_quedas_2026_10_12_14_15_40_5.307s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 012_quedas_2026_10_12_14_16_10_5.016s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 013_quedas_2026_10_12_14_16_39_7.888s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 014_quedas_2026_10_16_20_00_47_6.113s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 015_quedas_2026_10_16_20_01_16_4.824s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 016_quedas_2026_10_16_20_01_44_8.406s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 017_quedas_2026_10_16_20_02_09_8.309s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 018_quedas_2026_10_16_20_02_34_5.299s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 019_quedas_2026_10_16_20_02_56_6.819s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 020_quedas_2026_10_16_20_03_17_4.254s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 021_quedas_2026_10_16_20_03_43_3.166s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 022_quedas_2026_10_16_20_04_06_7.278s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 023_quedas_2026_10_16_20_04_29_5.448s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 024_quedas_2026_10_16_20_06_23_5.017s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 025_quedas_2026_10_16_20_06_41_3.951s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 026_quedas_2026_10_16_20_07_00_4.594s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 027_quedas_2026_10_16_20_07_22_7.081s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 028_quedas_2026_10_16_20_07_44_5.995s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 029_quedas_2026_10_16_20_08_08_7.032s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 030_quedas_2026_10_16_20_08_35_6.540s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 031_quedas_2026_10_16_20_09_10_4.273s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 032_quedas_2026_10_16_20_09_29_7.608s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 033_quedas_2026_10_16_20_09_57_7.291s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 034_quedas_2026_11_08_14_34_14_6.361s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 035_quedas_2026_11_08_14_34_44_6.714s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 036_quedas_2026_11_08_14_37_54_6.133s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 037_quedas_2026_11_08_14_38_24_5.204s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 038_quedas_2026_11_08_14_38_46_6.078s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 039_quedas_2026_11_08_14_39_19_5.993s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 040_quedas_2026_11_08_14_39_42_5.387s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 041_quedas_2026_11_08_14_40_05_6.806s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 042_quedas_2026_11_08_14_40_35_6.125s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 043_quedas_2026_11_08_14_40_57_5.788s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 044_quedas_2026_11_08_14_41_21_5.848s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 045_quedas_2026_11_08_14_41_46_5.442s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 046_quedas_2026_11_08_14_45_10_5.784s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 047_quedas_2026_11_08_14_45_32_7.018s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 048_quedas_2026_11_08_14_45_57_5.650s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 049_quedas_2026_11_08_14_46_21_7.044s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 050_quedas_2026_11_08_14_46_55_7.191s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 051_quedas_2026_11_08_14_47_27_6.364s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 052_quedas_2026_11_08_14_48_01_6.166s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 053_quedas_2026_11_08_14_48_29_6.380s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 054_quedas_2026_11_08_14_48_58_6.187s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 055_quedas_2026_11_08_14_49_27_6.606s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 056_quedas_2026_11_08_14_51_51_7.783s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 057_quedas_2026_11_08_14_52_27_10.284s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 058_quedas_2026_11_08_14_52_57_8.365s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 059_quedas_2026_11_08_14_53_21_6.953s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 060_quedas_2026_11_08_14_53_52_8.891s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 061_quedas_2026_11_08_14_54_22_10.186s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 062_quedas_2026_11_08_14_54_57_6.116s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 063_quedas_2026_11_08_14_55_28_8.899s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 064_quedas_2026_11_08_14_55_58_9.300s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 065_quedas_2026_11_08_14_56_32_6.294s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 066_quedas_2026_11_08_14_59_17_5.667s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 067_quedas_2026_11_08_14_59_43_6.270s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 068_quedas_2026_11_08_15_00_10_5.435s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 069_quedas_2026_11_08_15_00_33_5.938s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 070_quedas_2026_11_08_15_00_57_5.813s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 071_quedas_2026_11_08_15_01_23_5.184s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 072_quedas_2026_11_08_15_01_52_5.958s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 073_quedas_2026_11_08_15_02_17_5.613s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 074_quedas_2026_11_08_15_02_44_6.130s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 075_quedas_2026_11_08_15_03_24_6.351s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 076_quedas_2026_11_08_15_07_41_6.537s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 077_quedas_2026_11_08_15_08_04_7.217s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 078_quedas_2026_11_08_15_08_28_5.708s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 079_quedas_2026_11_08_15_08_52_6.828s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 080_quedas_2026_11_08_15_09_20_6.692s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 081_quedas_2026_11_08_15_09_48_5.855s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 082_quedas_2026_11_08_15_10_19_5.887s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 083_quedas_2026_11_08_15_10_46_4.219s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 084_quedas_2026_11_08_15_11_10_6.468s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 085_quedas_2026_11_08_15_11_40_5.790s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 086_quedas_2026_11_08_15_15_01_5.360s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 087_quedas_2026_11_08_15_16_01_5.169s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 088_quedas_2026_11_08_15_16_28_6.014s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 089_quedas_2026_11_08_15_17_02_5.267s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 090_quedas_2026_11_08_15_17_32_5.117s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 091_quedas_2026_11_08_15_17_58_5.078s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 092_quedas_2026_11_08_15_18_24_6.088s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 093_quedas_2026_11_08_15_18_54_5.552s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 094_quedas_2026_11_08_15_19_25_5.721s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 095_quedas_2026_11_08_15_19_52_5.618s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 096_quedas_2026_11_08_15_22_49_5.446s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 097_quedas_2026_11_08_15_23_13_6.223s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 098_quedas_2026_11_08_15_23_42_5.990s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 099_quedas_2026_11_08_15_24_08_5.506s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 100_quedas_2026_11_08_15_24_38_5.699s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 101_quedas_2026_11_08_15_25_07_7.233s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 102_quedas_2026_11_08_15_25_40_5.833s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 103_quedas_2026_11_08_15_26_08_5.928s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 104_quedas_2026_11_08_15_26_35_5.755s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 105_quedas_2026_11_08_15_27_00_6.009s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 106_quedas_2026_11_08_15_32_57_5.789s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 107_quedas_2026_11_08_15_33_23_5.248s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 108_quedas_2026_11_08_15_33_45_5.712s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 109_quedas_2026_11_08_15_34_15_5.874s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 110_quedas_2026_11_08_15_34_40_5.534s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 111_quedas_2026_11_08_15_35_04_6.264s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 112_quedas_2026_11_08_15_35_26_5.452s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 113_quedas_2026_11_08_15_35_50_6.475s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 114_quedas_2026_11_08_15_36_15_5.526s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 115_quedas_2026_11_08_15_36_38_5.163s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 116_quedas_2026_11_08_15_51_07_5.631s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 117_quedas_2026_11_08_15_51_31_5.923s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 118_quedas_2026_11_08_15_51_59_6.056s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 119_quedas_2026_11_08_15_52_28_6.557s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 120_quedas_2026_11_08_15_53_02_5.587s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 121_quedas_2026_11_08_15_53_29_5.851s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 122_quedas_2026_11_08_15_53_54_6.432s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 123_quedas_2026_11_08_15_54_34_5.456s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 124_quedas_2026_11_08_15_54_57_5.569s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── 125_quedas_2026_11_08_15_55_23_6.310s
+    │   ├── Accelerometer.csv
+    │   ├── Gravity.csv
+    │   ├── Gyroscope.csv
+    │   └── Orientation.csv
+    ├── anotacoes.csv
+    ├── exclusoes.csv
+    └── janelas_250ms.csv
+
+164 directories, 844 files

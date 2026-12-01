@@ -1,0 +1,6 @@
+﻿etapa_modelo,n_features,limiar_mediano,f1,recall_evento,AP_global,AP_so_quedas,FA_por_hora,score_composto
+Etapa 1: Anti-gap + Sub-5Hz + Deadzone (RF padrão),17,0.5,0.967 ± nan,0.968 ± nan,0.992 ± nan,0.997 ± nan,1.98,0.9045
+Etapa 1+2: + Seleção Pós-Aug + Calibração k0/k1 (RF),28,0.575,0.973 ± nan,0.968 ± nan,0.992 ± nan,0.999 ± nan,0.49,0.9656
+Etapa 1+2+3: LogReg_L2,28,0.6,0.975 ± nan,0.968 ± nan,0.986 ± nan,0.997 ± nan,0.99,0.9433
+Etapa 1+2+3: RF_Rasa_Regularizada,28,0.4,0.967 ± nan,0.968 ± nan,0.992 ± nan,0.999 ± nan,1.98,0.9049
+Etapa 1+2+3: HistGB_Regularizado,28,0.775,0.973 ± nan,0.968 ± nan,0.986 ± nan,0.997 ± nan,0.99,0.9429

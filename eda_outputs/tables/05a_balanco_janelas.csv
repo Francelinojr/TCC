@@ -1,0 +1,7 @@
+﻿recorte,n
+Total bruto de janelas,9454
+Excluídas (exclusoes.csv),0
+Ambíguas (sobreposição parcial),220
+Utilizáveis - Normal (y=0),8730
+Utilizáveis - Quedas Pré/Pós (y=0),240
+Utilizáveis - Quedas Evento (y=1),264
