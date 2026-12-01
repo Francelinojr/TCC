@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,23129RA5FL,1794680190461,2026-11-14_18-16-30,America/Fortaleza,android,1.68.1,fe9cc67b-9b1b-4353-8d37-100d7b684175,Accelerometer|Gravity|Gyroscope|Orientation|Location|Annotation|TotalAcceleration|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10|0||10|10|10,false,35
