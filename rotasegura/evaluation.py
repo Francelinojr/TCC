@@ -217,22 +217,21 @@ def gerar_figuras_avaliacao(
     cm = cm_df.to_numpy()
 
     # 1. Matriz de confusão
-    fig, ax = plt.subplots(figsize=(5.2, 4.5))
+    fig, ax = plt.subplots(figsize=(6.2, 4.8))
     im = ax.imshow(cm, cmap="Blues")
     ax.set_xticks([0, 1])
     ax.set_yticks([0, 1])
     ax.set_xticklabels(["Pred: Não Queda", "Pred: Queda"])
     ax.set_yticklabels(["Real: Não Queda", "Real: Queda"])
-    ax.set_title(f"Matriz de Confusão OOF — {nome_modelo}")
+    ax.set_title(f"Matriz de Confusão OOF — {nome_modelo}", pad=10)
     vmax = cm.max() if cm.size else 1
     for i in range(2):
         for j in range(2):
             cor = "white" if cm[i, j] > vmax * 0.5 else "black"
             ax.text(j, i, f"{int(cm[i, j])}", ha="center", va="center", color=cor, fontsize=12, fontweight="bold")
     fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
-    fig.tight_layout()
     p_cm = figures_dir / "matriz_confusao.png"
-    fig.savefig(p_cm, dpi=150)
+    fig.savefig(p_cm, dpi=300, bbox_inches="tight", pad_inches=0.15)
     plt.close(fig)
     geradas.append(p_cm)
 

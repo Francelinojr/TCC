@@ -320,6 +320,144 @@ def plot_exemplo_temporal_queda(
     return out
 
 
+def plot_benchmark_embarcado(
+    bench_base_df: pd.DataFrame,
+    bench_opt_df: pd.DataFrame,
+    fig_dir: Path,
+) -> Path:
+    """Compara o benchmark inicial (sklearn) vs. otimizado (NumPy + motor portátil)."""
+    base_stages = bench_base_df.iloc[:-1].reset_index(drop=True)
+    opt_stages = bench_opt_df.iloc[:-1].reset_index(drop=True)
+    base_tot = bench_base_df.iloc[-1]
+    opt_tot = bench_opt_df.iloc[-1]
+
+    stage_labels = [
+        "1. Filtragem causal\n+ canais derivados",
+        "2. Extração de features\n(29 selecionadas)",
+        "3. Inferência RF\n+ calibração Platt",
+    ]
+    base_ms = base_stages["media_ms"].to_numpy(float)
+    base_p95 = base_stages["p95_ms"].to_numpy(float)
+    opt_ms = opt_stages["media_ms"].to_numpy(float)
+    opt_p95 = opt_stages["p95_ms"].to_numpy(float)
+
+    tot_base_ms = float(base_tot["media_ms"])
+    tot_opt_ms = float(opt_tot["media_ms"])
+    pct_base = float(base_tot["pct_orcamento_500ms"])
+    pct_opt = float(opt_tot["pct_orcamento_500ms"])
+    ram_base_kb = float(base_tot["pico_ram_inferencia_kb"])
+    ram_opt_kb = float(opt_tot["pico_ram_kb"])
+    speedup_tot = tot_base_ms / tot_opt_ms
+    ram_factor = ram_base_kb / ram_opt_kb
+
+    def _br(val: float, casas: int = 2) -> str:
+        return f"{val:.{casas}f}".replace(".", ",")
+
+    fig = plt.figure(figsize=(13.2, 5.2))
+    gs = fig.add_gridspec(2, 2, width_ratios=[1.85, 1.15], hspace=0.46, wspace=0.28)
+    ax_left = fig.add_subplot(gs[:, 0])
+    ax_lat = fig.add_subplot(gs[0, 1])
+    ax_ram = fig.add_subplot(gs[1, 1])
+
+    # Painel esquerdo: Latência por estágio (Inicial vs. Otimizado)
+    y = np.arange(len(stage_labels))
+    h = 0.35
+    b_init = ax_left.barh(
+        y - h / 2,
+        base_ms,
+        height=h,
+        color=PALETA[0],
+        alpha=0.92,
+        label=f"Pipeline inicial — sklearn ({_br(tot_base_ms)} ms)",
+    )
+    b_opt = ax_left.barh(
+        y + h / 2,
+        opt_ms,
+        height=h,
+        color=PALETA[1],
+        alpha=0.92,
+        label=f"Pipeline otimizado — NumPy + portátil ({_br(tot_opt_ms)} ms)",
+    )
+
+    for b, m, p95 in zip(b_init, base_ms, base_p95):
+        ax_left.text(
+            m + 0.55,
+            b.get_y() + b.get_height() / 2,
+            f"{_br(m)} ms (P95: {_br(p95)})",
+            va="center",
+            ha="left",
+            fontsize=8.8,
+            color="#1f2d3d",
+        )
+    for idx, (b, m, p95) in enumerate(zip(b_opt, opt_ms, opt_p95)):
+        ganho = base_ms[idx] / m
+        sufixo = f"  ({_br(ganho, 1)}×)" if ganho >= 1.5 else ""
+        ax_left.text(
+            m + 0.55,
+            b.get_y() + b.get_height() / 2,
+            f"{_br(m)} ms (P95: {_br(p95)}){sufixo}",
+            va="center",
+            ha="left",
+            fontsize=8.8,
+            fontweight="bold" if ganho >= 1.5 else "normal",
+            color="#1c5c39",
+        )
+
+    ax_left.set_yticks(y)
+    ax_left.set_yticklabels(stage_labels, fontsize=9.8)
+    ax_left.invert_yaxis()
+    ax_left.set_xlabel("Tempo médio por janela de 2,0 s (ms — single-thread)")
+    ax_left.set_title("Tempo de Execução por Estágio")
+    ax_left.set_xlim(0.0, float(base_ms.max()) * 1.62)
+    ax_left.legend(loc="upper right", frameon=True, fontsize=8.8)
+
+    # Painel superior direito: Latência Total + % do orçamento de 500 ms
+    cats = ["Inicial", "Otimizado"]
+    bars_lat = ax_lat.barh(cats, [tot_base_ms, tot_opt_ms], height=0.52, color=[PALETA[0], PALETA[1]], alpha=0.92)
+    ax_lat.invert_yaxis()
+    ax_lat.set_xlim(0.0, tot_base_ms * 2.05)
+    ax_lat.set_xlabel("Latência total por janela (ms)")
+    ax_lat.set_title(f"Latência Total ({_br(speedup_tot, 1)}× mais rápido)")
+    for b, m, pct in zip(bars_lat, [tot_base_ms, tot_opt_ms], [pct_base, pct_opt]):
+        ax_lat.text(
+            m + 1.5,
+            b.get_y() + b.get_height() / 2,
+            f"{_br(m)} ms ({_br(pct)}% de 500 ms)",
+            va="center",
+            ha="left",
+            fontsize=8.8,
+            fontweight="bold" if m == tot_opt_ms else "normal",
+        )
+
+    # Painel inferior direito: Pico de RAM
+    bars_ram = ax_ram.barh(cats, [ram_base_kb, ram_opt_kb], height=0.52, color=[PALETA[0], PALETA[1]], alpha=0.92)
+    ax_ram.invert_yaxis()
+    ax_ram.set_xlim(0.0, ram_base_kb * 1.42)
+    ax_ram.set_xlabel("Pico de RAM na inferência (KB)")
+    ax_ram.set_title(f"Uso de Memória ({_br(ram_factor, 1)}× menor)")
+    for b, kb in zip(bars_ram, [ram_base_kb, ram_opt_kb]):
+        ax_ram.text(
+            kb + 14.0,
+            b.get_y() + b.get_height() / 2,
+            f"{_br(kb, 1)} KB",
+            va="center",
+            ha="left",
+            fontsize=9.0,
+            fontweight="bold" if kb == ram_opt_kb else "normal",
+        )
+
+    fig.suptitle(
+        "Benchmark de Inferência Embarcada — Pipeline Inicial vs. Otimizado (1 thread, janela de 2,0 s)",
+        fontsize=12.5,
+        fontweight="bold",
+        y=0.99,
+    )
+    out = fig_dir / "13_benchmark_embarcado.png"
+    fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.18)
+    plt.close(fig)
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Gera gráficos adicionais em 300 DPI para o TCC — RotaSegura")
     parser.add_argument("--data-dir", type=str, default="Dataset")
@@ -355,6 +493,16 @@ def main() -> None:
         plot_tradeoff_limiar(oof_df, eventos, cfg, thr_consenso, fig_dir),
         plot_exemplo_temporal_queda(Path(args.data_dir), oof_df, eventos, cfg, fig_dir, sid=args.exemplo_sid),
     ]
+    bench_base_path = out_dir / "tcc_estudos" / "04_benchmark_embarcado.csv"
+    bench_opt_path = out_dir / "tcc_estudos" / "07_benchmark_otimizado.csv"
+    if bench_base_path.exists() and bench_opt_path.exists():
+        gerados.append(
+            plot_benchmark_embarcado(
+                pd.read_csv(bench_base_path),
+                pd.read_csv(bench_opt_path),
+                fig_dir,
+            )
+        )
     for p in gerados:
         print("Gerado:", p)
 
