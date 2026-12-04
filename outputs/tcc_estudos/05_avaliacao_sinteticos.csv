@@ -1,0 +1,2 @@
+﻿cenario,n_sinteticos_total_anotados,n_sinteticos_avaliados_sem_vazamento,n_sinteticos_com_mae_mapeada,n_janelas_avaliadas,AP,f1,precisao,recall_janela,recall_evento,eventos_detectados,n_eventos,brier,ece
+Sinteticos/ isolados (0% sessões-mãe no treino),42,42,1,568,0.9447112634577709,0.9629629629629629,0.975,0.9512195121951219,0.9523809523809523,40,42,0.01119158540655876,0.00964965455714691

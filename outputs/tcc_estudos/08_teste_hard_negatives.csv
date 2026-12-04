@@ -1,0 +1,9 @@
+﻿cenario,n_janelas,p_max,p_mediana,fp_debounce_1,fp_debounce_2,status_watchdog
+"Reais Normal — Top 50 picos de |Acc| (lombadas/buracos reais, OOF)",50,0.0741,0.000467,0,0,OK
+"Reais Normal — Top 50 picos de |Jerk| (impactos bruscos reais, OOF)",50,0.0741,0.000467,0,0,OK
+"Adversarial — Lombada vertical forte (12 m/s², sem tombamento)",1,0.0093,0.0093,0,0,OK
+Adversarial — Buraco seco + vibração 15 Hz (16 m/s²),1,0.0004,0.0004,0,0,OK
+Adversarial — Frenagem brusca (-8 m/s² longitudinal),1,0.0062,0.0062,0,0,OK
+Adversarial — Curva inclinada 25° com retorno,1,0.0007,0.0007,0,0,OK
+"Adversarial — Retirar celular do suporte (40° lento, sem impacto)",1,0.4939,0.4939,1,0,PRE_ALERTA_IMU
+Watchdog — Dropout de 500 ms no sensor,1,,,0,0,SENSOR_DROPOUT

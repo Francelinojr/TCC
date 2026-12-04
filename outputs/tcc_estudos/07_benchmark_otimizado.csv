@@ -1,0 +1,5 @@
+﻿estagio,media_ms,p50_ms,p95_ms,p99_ms,pct_orcamento_500ms,pico_ram_kb
+1. Filtragem causal + canais,4.303,4.274,4.523,4.855,0.86,118.8
+2. Extrator rápido (29 features NumPy),3.24,3.209,3.37,3.867,0.65,118.8
+"3. Inferência portátil (Python puro, 200 árvores)",1.306,1.293,1.375,1.476,0.26,118.8
+"TOTAL OTIMIZADO por janela de 2,0s",8.849,8.785,9.256,9.968,1.77,118.8

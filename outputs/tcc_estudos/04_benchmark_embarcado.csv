@@ -1,0 +1,5 @@
+﻿estagio,media_ms,p50_ms,p95_ms,p99_ms,pct_orcamento_500ms,tamanho_modelo_kb,pico_ram_inferencia_kb
+1. Filtragem causal + canais,4.512,4.462,4.77,5.342,0.9,773.6,752.8
+2. Extração de features (29 sel.),29.88,29.711,31.552,34.548,5.98,773.6,752.8
+3. Inferência RF + Platt (1 thread),30.537,30.23,32.337,35.846,6.11,773.6,752.8
+"TOTAL por janela de 2,0s",64.93,64.355,68.606,72.612,12.99,773.6,752.8

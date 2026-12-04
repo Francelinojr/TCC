@@ -1,0 +1,29 @@
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter / IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Dados brutos pesados (manter fora do Git; baixar/extrair localmente em Dataset/)
+Dataset/
+Datasetog/
+*.zip
+
+# Saídas temporárias e artefatos binários grandes
+eda_outputs/
+outputs_demo/
+outputs/synthetic_dataset/
+outputs/predictions/predicoes_oof_vencedor.csv
+outputs/models/*.joblib

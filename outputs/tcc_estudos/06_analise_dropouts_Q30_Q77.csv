@@ -1,0 +1,7 @@
+﻿session_id,sensor,evento_ini_s,evento_fim_s,evento_dur_s,gap_ini_s,gap_fim_s,gap_dur_s,sobreposicao_gap_evento_s,pct_evento_coberto_pelo_gap
+Q(30),Accelerometer,6.31,7.229,0.919,7.194,7.333,0.138,0.035,3.8
+Q(30),Gyroscope,6.31,7.229,0.919,7.194,7.333,0.138,0.035,3.8
+Q(30),Gravity,6.31,7.229,0.919,7.194,7.333,0.138,0.035,3.8
+Q(77),Accelerometer,5.923,7.065,1.142,6.873,6.981,0.107,0.107,9.4
+Q(77),Gyroscope,5.923,7.065,1.142,6.873,6.981,0.107,0.107,9.4
+Q(77),Gravity,5.923,7.065,1.142,6.873,6.981,0.107,0.107,9.4
