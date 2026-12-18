@@ -27,3 +27,10 @@ outputs_demo/
 outputs/synthetic_dataset/
 outputs/predictions/predicoes_oof_vencedor.csv
 outputs/models/*.joblib
+
+# Arquivos locais da defesa/apresentação acadêmica (manter fora do repositório público)
+*.pptx
+gerar_apresentacao_tcc.py
+ROTEIRO_TCC_E_SLIDES.md
+prototipo_rotasegura.html
+outputs/replay_demo_data.json

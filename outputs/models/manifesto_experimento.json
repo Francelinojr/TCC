@@ -1,7 +1,7 @@
 {
   "versao_pacote": "0.2.0",
-  "dataset": "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\Dataset",
-  "out_dir": "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\outputs",
+  "dataset": "Dataset",
+  "out_dir": "outputs",
   "tempo_execucao_s": 903.47,
   "modelo_vencedor": "RF_Rasa_Regularizada",
   "score_composto_vencedor": 0.9724033860749404,
@@ -49,9 +49,9 @@
     }
   },
   "figuras_geradas": [
-    "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\outputs\\figures\\matriz_confusao.png",
-    "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\outputs\\figures\\curva_pr.png",
-    "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\outputs\\figures\\curva_calibracao.png"
+    "outputs/figures/matriz_confusao.png",
+    "outputs/figures/curva_pr.png",
+    "outputs/figures/curva_calibracao.png"
   ],
   "config": {
     "fs": 100.0,
@@ -115,5 +115,5 @@
     "n_janelas_treino": 15150,
     "n_sessoes_treino": 110
   },
-  "artefato_modelo": "C:\\Users\\junio\\OneDrive\\Área de Trabalho\\rotasegura_revisao\\outputs\\models\\modelo_final.joblib"
+  "artefato_modelo": "outputs/models/modelo_final.joblib"
 }

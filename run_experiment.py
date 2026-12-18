@@ -152,6 +152,15 @@ def _df_para_markdown(df: pd.DataFrame, floatfmt: str = ".4f") -> str:
     return "\n".join([header, sep, *rows])
 
 
+def _caminho_relativo_seguro(p: Path) -> str:
+    """Converte um caminho para POSIX relativo ao diretório atual (sem expor caminhos locais)."""
+    try:
+        rel = p.resolve().relative_to(Path.cwd().resolve())
+        return rel.as_posix() or "."
+    except ValueError:
+        return p.name
+
+
 def _formatar_relatorio_md(
     cfg: Config,
     data_dir: Path,
@@ -169,7 +178,7 @@ def _formatar_relatorio_md(
     linhas = [
         "# Relatório de Experimento — RotaSegura\n",
         f"- **Versão do pacote**: `{PKG_VERSION}`",
-        f"- **Dataset**: `{data_dir.resolve()}`",
+        f"- **Dataset**: `{_caminho_relativo_seguro(data_dir)}`",
         f"- **Taxa de amostragem alvo**: `{cfg.fs} Hz` | **Janela**: `{cfg.janela_s}s` | **Passo**: `{cfg.passo_s}s`",
         f"- **Alinhamento**: `max_gap_s={cfg.max_gap_s}s`, `align_tol_s={cfg.align_tol_s}s`, `anti_aliasing={cfg.usar_anti_aliasing}`",
         f"- **Sintéticos**: `{cfg.incluir_sinteticos}` | **Calibração**: `{cfg.calibracao_metodo}` | **Sementes CV**: `{list(cfg.sementes_cv)}` | **Folds**: `{cfg.n_splits}`\n",
@@ -388,8 +397,8 @@ def run_pipeline(
 
     manifesto = {
         "versao_pacote": PKG_VERSION,
-        "dataset": str(dataset_path.resolve()),
-        "out_dir": str(out_path.resolve()),
+        "dataset": _caminho_relativo_seguro(dataset_path),
+        "out_dir": _caminho_relativo_seguro(out_path),
         "tempo_execucao_s": round(time.time() - t_ini, 2),
         "modelo_vencedor": vencedor,
         "score_composto_vencedor": float(comp_df.iloc[0]["score_composto"]),
@@ -397,10 +406,10 @@ def run_pipeline(
         "limiar_modelo_final": float(artefato["threshold"]),
         "features_consenso": res_venc.features_consenso,
         "matriz_confusao_oof": cm_df.to_dict(),
-        "figuras_geradas": [str(p.resolve()) for p in figuras_geradas],
+        "figuras_geradas": [_caminho_relativo_seguro(p) for p in figuras_geradas],
         "config": cfg.to_dict(),
         "metadata_modelo_final": artefato["metadata"],
-        "artefato_modelo": str(modelo_path.resolve()),
+        "artefato_modelo": _caminho_relativo_seguro(modelo_path),
     }
     (models_dir / "manifesto_experimento.json").write_text(
         json.dumps(manifesto, indent=2, ensure_ascii=False), encoding="utf-8"

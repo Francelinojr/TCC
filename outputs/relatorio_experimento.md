@@ -1,7 +1,7 @@
 # Relatório de Experimento — RotaSegura
 
 - **Versão do pacote**: `0.2.0`
-- **Dataset**: `C:\Users\junio\OneDrive\Área de Trabalho\rotasegura_revisao\Dataset`
+- **Dataset**: `Dataset`
 - **Taxa de amostragem alvo**: `100.0 Hz` | **Janela**: `2.0s` | **Passo**: `1.0s`
 - **Alinhamento**: `max_gap_s=0.05s`, `align_tol_s=0.05s`, `anti_aliasing=True`
 - **Sintéticos**: `ignorar` | **Calibração**: `platt` | **Sementes CV**: `[0, 1, 2]` | **Folds**: `5`
